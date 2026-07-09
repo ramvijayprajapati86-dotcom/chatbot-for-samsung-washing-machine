@@ -1,0 +1,8 @@
+streamlit
+beautifulsoup4
+langchain
+langchain-community
+langchain-openai
+faiss-cpu
+tiktoken
+openai
